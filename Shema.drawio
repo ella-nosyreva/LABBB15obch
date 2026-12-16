@@ -1,1 +1,82 @@
+<mxGraphModel dx="963" dy="621" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Начало" vertex="1">
+      <mxGeometry height="40" width="120" x="340" y="20" as="geometry" />
+    </mxCell>
+    <mxCell id="menu" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Вывести меню и ввести choice" vertex="1">
+      <mxGeometry height="45" width="220" x="290" y="90" as="geometry" />
+    </mxCell>
+    <mxCell id="chk0" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="choice == 0?" vertex="1">
+      <mxGeometry height="50" width="150" x="325" y="165" as="geometry" />
+    </mxCell>
+    <mxCell id="end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Конец" vertex="1">
+      <mxGeometry height="40" width="120" x="560" y="170" as="geometry" />
+    </mxCell>
+    <mxCell id="chk1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="choice == 1?" vertex="1">
+      <mxGeometry height="50" width="150" x="325" y="245" as="geometry" />
+    </mxCell>
+    <mxCell id="t1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Задание 1: ввод имени,&#xa;верхний регистр, &#39;!&#39; до 40" vertex="1">
+      <mxGeometry height="50" width="190" x="525" y="245" as="geometry" />
+    </mxCell>
+    <mxCell id="chk2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="choice == 2?" vertex="1">
+      <mxGeometry height="50" width="150" x="325" y="325" as="geometry" />
+    </mxCell>
+    <mxCell id="t2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Задание 2: замена &#39;а&#39;/&#39;А&#39; на &#39;@&#39;&#xa;и вывод приветствия" vertex="1">
+      <mxGeometry height="50" width="190" x="525" y="325" as="geometry" />
+    </mxCell>
+    <mxCell id="err" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Вывести ошибку меню" vertex="1">
+      <mxGeometry height="40" width="190" x="305" y="405" as="geometry" />
+    </mxCell>
+    <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="menu">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e2" edge="1" parent="1" source="menu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="chk0">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e3" edge="1" parent="1" source="chk0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="end" value="Да">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e4" edge="1" parent="1" source="chk0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="chk1" value="Нет">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" edge="1" parent="1" source="chk1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="t1" value="Да">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" edge="1" parent="1" source="chk1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="chk2" value="Нет">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e7" edge="1" parent="1" source="chk2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="t2" value="Да">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" edge="1" parent="1" source="chk2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="err" value="Нет">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e9" edge="1" parent="1" source="t1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="menu">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="745" y="270" />
+          <mxPoint x="745" y="112" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e10" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="menu">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="745" y="350" />
+          <mxPoint x="745" y="112" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e11" edge="1" parent="1" source="err" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;" target="menu">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="250" y="425" />
+          <mxPoint x="250" y="112" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+  </root>
+</mxGraphModel>
 
