@@ -21,7 +21,7 @@
 
 ### Блок-схема
 
-![Блок-схема алгоритма](Lab15_Prac_AlgSchema.svg)
+<img width="512" height="427" alt="Диаграмма без названия drawio (2)" src="https://github.com/user-attachments/assets/6bc34be8-f954-4d69-97fc-1b9d42a3a696" />
 
 *Исходный код схемы для draw.io: [Shema.drawio](Shema.drawio)*
 
